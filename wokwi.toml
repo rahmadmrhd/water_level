@@ -1,0 +1,14 @@
+[wokwi]
+version = 1
+firmware = '.pio/build/esp32doit-devkit-v1/firmware.bin'
+elf = '.pio/build/esp32doit-devkit-v1/firmware.elf'
+
+# Forward http://localhost:8180 ke port 80 ESP32 simulator
+[[net.forward]]
+from = "localhost:8180"
+to = "target:80"
+
+# Forward ws://localhost:8181 ke port 81 ESP32 simulator
+[[net.forward]]
+from = "localhost:8181"
+to = "target:81"
